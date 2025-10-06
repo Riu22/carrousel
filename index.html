@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrusel de Imágenes Usable</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <section class="carousel-container" aria-label="Productos destacados">
+        
+        <div class="carousel-track-container">
+            <ul class="carousel-track">
+                
+                <li class="carousel-slide current-slide">
+                    <div class="slide-content" 
+                         data-image="imagen1.png">
+                        <div class="text-overlay">
+                            <h2>Novedad: Zapatillas Pro</h2>
+                            <p>Comodidad y rendimiento en un solo diseño. **¡Mira los detalles!**</p>
+                            <a href="#" class="cta-button">Ver Colección</a>
+                        </div>
+                    </div>
+                </li>
+                
+                <li class="carousel-slide">
+                    <div class="slide-content" 
+                         data-image="imagen2.png">
+                        <div class="text-overlay">
+                            <h2>20% de Descuento</h2>
+                            <p>En toda la sección de invierno. ¡Oferta por tiempo limitado!</p>
+                            <a href="#" class="cta-button">Comprar Ahora</a>
+                        </div>
+                    </div>
+                </li>
+
+                <li class="carousel-slide">
+                    <div class="slide-content" 
+                         data-image="imagen3.png">
+                        <div class="text-overlay">
+                            <h2>Únete al Club VIP</h2>
+                            <p>Recibe noticias exclusivas y envíos gratis.</p>
+                            <a href="#" class="cta-button">Registrarse</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <button class="carousel-button prev" aria-label="Diapositiva anterior" disabled>
+            <span aria-hidden="true">&#10094;</span> </button>
+        <button class="carousel-button next" aria-label="Diapositiva siguiente">
+            <span aria-hidden="true">&#10095;</span> </button>
+
+        <div class="carousel-nav">
+            <button class="carousel-indicator current-slide" aria-label="Ir a diapositiva 1"></button>
+            <button class="carousel-indicator" aria-label="Ir a diapositiva 2"></button>
+            <button class="carousel-indicator" aria-label="Ir a diapositiva 3"></button>
+        </div>
+
+    </section>
+
+    <script src="carousel.js"></script>
+</body>
+</html>

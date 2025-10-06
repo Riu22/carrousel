@@ -1,0 +1,146 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #e9e9e9;
+}
+
+.carousel-container {
+    position: relative; 
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    overflow: hidden; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.carousel-track-container {
+    padding: 0;
+    margin: 0;
+}
+
+.carousel-track {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex; 
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94); 
+}
+
+.carousel-slide {
+    flex-shrink: 0; 
+    width: 100%; 
+    height: 350px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slide-content {
+    width: 100%;
+    height: 100%;
+    background-size: cover; 
+    background-position: center; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.text-overlay {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 30px;
+    border-radius: 8px;
+    color: white;
+    max-width: 70%;
+}
+
+.text-overlay h2 {
+    font-size: 2.2em;
+    margin-bottom: 15px;
+}
+
+.text-overlay p {
+    font-size: 1.1em;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    padding: 18px 22px; 
+    cursor: pointer;
+    font-size: 26px;
+    z-index: 10; 
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.carousel-button:hover, .carousel-button:focus {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-button:disabled {
+    opacity: 0.4; 
+    cursor: default;
+}
+
+.carousel-button.prev {
+    left: 10px;
+}
+
+.carousel-button.next {
+    right: 10px;
+}
+
+.carousel-nav {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    z-index: 10;
+}
+
+.carousel-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.4); 
+    margin: 0 6px;
+    cursor: pointer;
+    padding: 0;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.carousel-indicator:hover {
+     background-color: rgba(255, 255, 255, 0.7);
+}
+
+.carousel-indicator.current-slide {
+    background-color: #3498db; 
+    transform: scale(1.2);
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 20px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+    font-size: 1.1em;
+}
+
+.cta-button:hover {
+    background-color: #2980b9;
+}
